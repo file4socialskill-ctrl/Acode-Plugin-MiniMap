@@ -912,7 +912,7 @@ class MiniMap {
     }
   }
 
-  private drawTextBlocks(ctx: CanvasRenderingContext2D, chunk: string, x: number, y: number, charWidth: number, rowHeight: number, fontSize: r): void {
+  private drawTextBlocks(ctx: CanvasRenderingContext2D, chunk: string, x: number, y: number, charWidth: number, rowHeight: number, fontSize: ): void {
     if (this.renderMode === 'text') {
       // Draw actual tiny characters (readable as minimap text, not full-size text)
       ctx.fillText(chunk, x, y);
