@@ -876,7 +876,7 @@ class MiniMap {
       const chunk = line.replace(/\t/g, '  ').slice(0, maxChars);
       ctx.fillStyle = defaultColor;
       ctx.globalAlpha = 0.55;
-      this.drawTextBlocks(ctx, chunk, paddingX, y, charWidth, rowHeight100, fontSize 100);
+      this.drawTextBlocks(ctx, chunk, paddingX, y, charWidth, rowHeight 100, fontSize 100);
     }
 
     ctx.restore();
