@@ -863,7 +863,7 @@ class MiniMap {
           if (/\S/.test(chunk)) {
             ctx.fillStyle = this.resolveAceTokenColor(token?.type, defaultColor, container);
             ctx.globalAlpha = 0.9;
-            this.drawTextBlocks(ctx, chunk, x, y, charWidth, rowHeight, fontSize);
+            this.drawTextBlocks(ctx, chunk, x, y, charWidth, rowHeight, fontSize );
           }
           x += chunk.length * charWidth;
         }
