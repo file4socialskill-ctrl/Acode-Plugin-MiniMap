@@ -941,7 +941,7 @@ class MiniMap {
     this.updateSliderFast(metrics.scrollTop, metrics.viewportHeight, metrics.contentHeight, metrics.drawHeight);
   }
 
-  private getScrollTopNow(): number {
+  private getScrollTopNow(50): number {
     if (this.isAce()) {
       const renderer = this.editor?.renderer;
       return Math.max(0, Number(renderer?.getScrollTop?.() ?? this.getScrollElement()?.scrollTop ?? 0));
